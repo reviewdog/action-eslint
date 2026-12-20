@@ -6,7 +6,7 @@ workflows:
     '.github/workflows/depup.yml':
         - 'actions/checkout@v7.0.1'
         - 'peter-evans/create-pull-request@v8.1.4'
-        - 'reviewdog/action-depup@v1.6.8'
+        - 'reviewdog/action-depup@v1.6.9'
     '.github/workflows/npm-publish.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-node@v7.2.0'
@@ -58,8 +58,8 @@ dependencies:
         commit: 'sha1-197560e40247a4a511e4a792e6dbcfbcabd37b03'
         owner_id: 18365890
         repo_id: 197176365
-    'reviewdog/action-depup@v1.6.8':
-        ref: 'v1.6.8'
-        commit: 'sha1-913d79bee393e8781552525257650430a28663e6'
+    'reviewdog/action-depup@v1.6.9':
+        ref: 'v1.6.9'
+        commit: 'sha1-9047d4b74b513dab320a8622f22fe2240f82c0b1'
         owner_id: 48765237
         repo_id: 234837904
